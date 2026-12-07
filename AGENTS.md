@@ -13,7 +13,7 @@ Gilt für jedes Modell und jeden Menschen. Bitte vor der Arbeit lesen.
 2. Neue Logik bekommt Tests in `<spiel>/tests/test_*.gd` (Methoden `test_*`, Basisklasse `TestCase`).
 3. Spielbares prüfen: Autopilot-Smoke-Test, bei optischen Änderungen zusätzlich ein Screenshot (siehe 5.).
 4. Commit pro Meilenstein oder sinnvoller Einheit (Conventional Commits, z. B. `feat(breakout): ...`, `fix(...)`), dann `git push`.
-5. **Releases & Versionierung:** Nach Meilensteinen oder relevanten Änderungen (neue Features, Bugfixes, Assets) ein Release erstellen mit `tools/release_game.sh <spiel> [patch|minor|major]` (z. B. `tools/release_game.sh lane_defenders minor`). Das Skript testet, baut, schnürt ZIPs, erstellt das GitHub-Release, aktualisiert `<spiel>-latest`, pflegt die `README.md` und stößt den Pages-Deploy an.
+5. **Releases & Versionierung:** Nach Meilensteinen oder relevanten Änderungen (neue Features, Bugfixes, Assets) ein Release erstellen mit `tools/release_game.sh <spiel> [patch|minor|major]` (z. B. `tools/release_game.sh lane_defenders minor`). Das Skript testet, baut, schnürt die Release-Archive (Linux `.tar.gz`, Windows/Web `.zip`, Android `.apk`), erstellt das GitHub-Release, aktualisiert `<spiel>-latest`, pflegt die `README.md` und stößt den Pages-Deploy an.
 6. Bei Fehlern von Spielern: Seed und Schritte erfragen, per Test oder Autopilot reproduzieren, beheben, Test ergänzen.
 7. Pläne, `README.md` des Spiels und `CREDITS.md` aktuell halten.
 
@@ -45,7 +45,7 @@ tools/run_tests.sh                           # Logik-Tests und Smoke-Test aller 
 tools/build_all.sh [spiel]                   # Exporte nach build/<spiel>/{linux,windows,web}
 tools/serve_web.sh <spiel> [port]            # Web-Build lokal ansehen
 tools/build_web_portal.sh [ziel]             # Web-Portal für GitHub Pages bauen
-tools/package_release.sh <spiel> <version>   # Release-ZIPs (Linux, Windows, Web) packen
+tools/package_release.sh <spiel> <version>   # Release-Archive (Linux .tar.gz, Windows/Web .zip) packen
 tools/release_game.sh <spiel> [art]          # Komplettes Release erstellen, taggen, hochladen & README updaten
 godot --path <spiel>                         # Spiel starten
 godot --path <spiel> -- --seed=42            # mit festem Seed

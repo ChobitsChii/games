@@ -28,7 +28,7 @@ tools/run_tests.sh                    # Tests aller Spiele
 tools/build_all.sh [spiel]            # Linux-, Windows- und Web-Export nach build/
 tools/serve_web.sh <spiel> [port]     # Web-Build lokal testen
 tools/build_web_portal.sh [ziel]      # GitHub Pages Web-Portal lokal bauen
-tools/package_release.sh <spiel> <v>  # Release-ZIPs (Linux, Windows, Web) packen
+tools/package_release.sh <spiel> <v>  # Release-Archive (Linux .tar.gz, Windows/Web .zip) packen
 ```
 
 Voraussetzung: Godot 4.7.2 mit Export-Templates (Linux, Windows, Web).

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Packt ein Spiel als Release-ZIP-Dateien für Linux, Windows und Web.
+# Packt ein Spiel als Release-Archive für Linux (.tar.gz), Windows (.zip), Web (.zip) und Android (.apk).
 # Aufruf: tools/package_release.sh <spiel> <version>
 # Beispiel: tools/package_release.sh lane_defenders v1.0.0
 set -euo pipefail
@@ -18,9 +18,10 @@ if [ ! -f "$ROOT/build/$NAME/linux/$NAME.x86_64" ] || [ ! -f "$ROOT/build/$NAME/
 	"$ROOT/tools/build_all.sh" "$NAME"
 fi
 
-# Linux ZIP
-echo "Packe Linux..."
-zip -j -9 "$OUT_DIR/${NAME}-${VERSION}-linux-x86_64.zip" "$ROOT/build/$NAME/linux/${NAME}.x86_64"
+# Linux tar.gz (erhält ausführbare Dateirechte wie +x)
+echo "Packe Linux (.tar.gz)..."
+chmod 755 "$ROOT/build/$NAME/linux/${NAME}.x86_64"
+tar -C "$ROOT/build/$NAME/linux" -cf - "${NAME}.x86_64" | gzip -9 > "$OUT_DIR/${NAME}-${VERSION}-linux-x86_64.tar.gz"
 
 # Windows ZIP
 echo "Packe Windows..."

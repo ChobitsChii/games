@@ -4,7 +4,7 @@
 # 1. Ermittelt oder erhöht die Semantic Version (patch / minor / major)
 # 2. Führt Tests aus
 # 3. Baut das Spiel für Linux, Windows und Web
-# 4. Packt die Release-ZIP-Archive
+# 4. Packt die Release-Archive (Linux .tar.gz, Windows/Web .zip)
 # 5. Erstellt das GitHub-Release via `gh release create`
 # 6. Aktualisiert den Floating-Tag/Release `<spiel>-latest`
 # 7. Passt README.md und tools/build_web_portal.sh an und pusht die Änderungen
@@ -101,17 +101,43 @@ echo ""
 echo "--- 1. Tests ausführen ---"
 "$ROOT/tools/run_tests.sh"
 
-# 2. Spiel bauen
+# 2. Versionen in export_presets.cfg, README.md und Web-Portal-Generator aktualisieren
 echo ""
-echo "--- 2. Spiel exportieren (Linux, Windows, Web) ---"
+echo "--- 2. Version in export_presets.cfg, README.md und Web-Portal aktualisieren ---"
+NEW_RAW_VER="${NEW_VERSION#v}"
+IFS='.' read -r NEW_MAJOR NEW_MINOR NEW_PATCH <<< "$NEW_RAW_VER"
+NEW_VER_CODE=$((NEW_MAJOR * 10000 + NEW_MINOR * 100 + NEW_PATCH))
+
+if grep -q 'version/code=' "$ROOT/$GAME/export_presets.cfg" && grep -q 'version/name=' "$ROOT/$GAME/export_presets.cfg"; then
+	sed -i -E "s/^version\/code=[0-9]+/version\/code=${NEW_VER_CODE}/" "$ROOT/$GAME/export_presets.cfg"
+	sed -i -E "s/^version\/name=\"[^\"]+\"/version\/name=\"${NEW_RAW_VER}\"/" "$ROOT/$GAME/export_presets.cfg"
+fi
+
+# Ersetze die Version in der README-Tabelle
+sed -i -E "s/(\[$DISPLAY_NAME\]\($GAME\/README\.md\)[[:space:]]*\|[[:space:]]*)(\`v[0-9]+\.[0-9]+\.[0-9]+\`)/\1\`$NEW_VERSION\`/" "$ROOT/README.md"
+
+# Ersetze die Version im Portal-Generator
+sed -i -E "/<h2>$DISPLAY_NAME<\/h2>/!b;n;n;s/<span class=\"tag tag-ver\">v[0-9]+\.[0-9]+\.[0-9]+<\/span>/<span class=\"tag tag-ver\">$NEW_VERSION<\/span>/" "$ROOT/tools/build_web_portal.sh"
+
+# 3. Spiel bauen
+echo ""
+echo "--- 3. Spiel exportieren (Linux, Windows, Web, Android) ---"
 "$ROOT/tools/build_all.sh" "$GAME"
 
-# 3. Release-Pakete packen
+# 4. Release-Pakete packen
 echo ""
-echo "--- 3. Release-ZIPs erstellen ---"
+echo "--- 4. Release-Archive erstellen ---"
 "$ROOT/tools/package_release.sh" "$GAME" "$NEW_VERSION"
 
-# 4. Release Notes zusammenstellen
+# 5. Versionsänderungen vor dem Release-Tag committen und pushen
+if ! git diff --quiet "$GAME/export_presets.cfg" README.md tools/build_web_portal.sh; then
+	git add "$GAME/export_presets.cfg" README.md tools/build_web_portal.sh
+	git commit -m "chore($GAME): bump version to $NEW_VERSION in export_presets, README, and portal"
+	git push origin main
+	echo "export_presets.cfg, README.md und Web-Portal committet und gepusht."
+fi
+
+# 6. Release Notes zusammenstellen
 COMMITS_LOG=""
 if [ -n "$LAST_TAG" ]; then
 	COMMITS_LOG="$(git log "${LAST_TAG}..HEAD" --pretty=format:"• %s" -- "$GAME" 2>/dev/null || true)"
@@ -126,7 +152,7 @@ NOTES="### $DISPLAY_NAME $NEW_VERSION
 $COMMITS_LOG
 
 #### Unterstützte Plattformen:
-• **Linux:** \`${GAME}-${NEW_VERSION}-linux-x86_64.zip\`
+• **Linux:** \`${GAME}-${NEW_VERSION}-linux-x86_64.tar.gz\`
 • **Windows:** \`${GAME}-${NEW_VERSION}-windows-x86_64.zip\`
 • **Web (HTML5):** \`${GAME}-${NEW_VERSION}-web.zip\` (auch direkt im Browser spielbar)"
 if [ -f "$ROOT/build/packages/$GAME/${GAME}-${NEW_VERSION}-android.apk" ]; then
@@ -134,17 +160,17 @@ if [ -f "$ROOT/build/packages/$GAME/${GAME}-${NEW_VERSION}-android.apk" ]; then
 • **Android (Signed Release APK):** \`${GAME}-${NEW_VERSION}-android.apk\`"
 fi
 
-# 5. GitHub Release erstellen
+# 7. GitHub Release erstellen
 echo ""
-echo "--- 4. GitHub Release $TAG_NAME erstellen ---"
+echo "--- 5. GitHub Release $TAG_NAME erstellen ---"
 gh release create "$TAG_NAME" \
 	--title "[$DISPLAY_NAME] $NEW_VERSION" \
 	--notes "$NOTES" \
 	"$ROOT/build/packages/$GAME"/*
 
-# 6. Floating Tag & Release aktualisieren
+# 8. Floating Tag & Release aktualisieren
 echo ""
-echo "--- 5. Floating Tag ${GAME}-latest aktualisieren ---"
+echo "--- 6. Floating Tag ${GAME}-latest aktualisieren ---"
 git tag -f "${GAME}-latest" HEAD
 git push -f origin "${GAME}-latest"
 
@@ -158,26 +184,10 @@ gh release create "${GAME}-latest" \
 	--notes "$LATEST_NOTES" \
 	"$ROOT/build/packages/$GAME"/*
 
-# 7. README.md und Portal aktualisieren
+# 9. Portal lokal neu generieren
 echo ""
-echo "--- 6. README.md und Web-Portal aktualisieren ---"
-# Ersetze die Version in der README-Tabelle
-# Suchmuster für Zeile mit [Display Name](...) | `vX.Y.Z`
-sed -i -E "s/(\[$DISPLAY_NAME\]\($GAME\/README\.md\)[[:space:]]*\|[[:space:]]*)(\`v[0-9]+\.[0-9]+\.[0-9]+\`)/\1\`$NEW_VERSION\`/" "$ROOT/README.md"
-
-# Ersetze die Version im Portal-Generator
-sed -i -E "/<h2>$DISPLAY_NAME<\/h2>/!b;n;n;s/<span class=\"tag tag-ver\">v[0-9]+\.[0-9]+\.[0-9]+<\/span>/<span class=\"tag tag-ver\">$NEW_VERSION<\/span>/" "$ROOT/tools/build_web_portal.sh"
-
-# Portal lokal neu generieren
+echo "--- 7. Web-Portal lokal generieren ---"
 "$ROOT/tools/build_web_portal.sh"
-
-# Prüfen, ob README oder tools modifiziert wurden, dann committen und pushen
-if ! git diff --quiet README.md tools/build_web_portal.sh; then
-	git add README.md tools/build_web_portal.sh
-	git commit -m "chore($GAME): bump version to $NEW_VERSION in README and portal"
-	git push origin main
-	echo "README.md und Web-Portal committet und gepusht."
-fi
 
 # Deploy-Pages Workflow anstoßen falls nötig
 gh workflow run deploy-pages.yml 2>/dev/null || true
