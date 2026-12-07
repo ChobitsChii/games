@@ -38,45 +38,45 @@
   "builds": [
     {
       "platform": "android",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/crypt-dash-v1.3.1/crypt_dash-v1.3.1-android.apk",
-      "sha256": "b574d82be06a8611e58322bcd1056e1c7d693aa58f4aa7d6ff716e095474ad69",
-      "file_size": 65076861,
-      "released_at": "2026-11-24T12:13:37Z",
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/crypt_dash-v1.3.2/crypt_dash-v1.3.2-android.apk",
+      "sha256": "76f24186892dc4c5a12d2d287c2b6febbf911caa99ee0a944f3e24a30070bd87",
+      "file_size": 65081035,
+      "released_at": "2026-12-07T08:35:30Z",
       "android": {
         "package_name": "de.chobitschii.crypt_dash",
-        "version_code": 10301,
+        "version_code": 10302,
         "signing_certificate_sha256": "3ccebe94fa10c7bd87cb2bf65550db66aea072c94a0c86a15cf145b0fe81b00b"
       }
     },
     {
       "platform": "linux",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/crypt_dash-v1.3.1/crypt_dash-v1.3.1-linux-x86_64.zip",
-      "sha256": "0c2fc47a8dfeec42d13452753033e65696f99e2f334cc3c3d8e545465131fe9b",
-      "file_size": 38763113,
-      "released_at": "2026-11-24T11:27:20Z"
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/crypt_dash-v1.3.2/crypt_dash-v1.3.2-linux-x86_64.tar.gz",
+      "sha256": "832f3f904c416a4640fa1d61c05665b25aba1c9fe606e41d551c723554378b90",
+      "file_size": 38766192,
+      "released_at": "2026-12-07T08:35:30Z"
     },
     {
       "platform": "windows",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/crypt_dash-v1.3.1/crypt_dash-v1.3.1-windows-x86_64.zip",
-      "sha256": "e753ae9c3241e051dc2214d153c84641d0c00bfec311a49e5ab49c876508dbe4",
-      "file_size": 48343913,
-      "released_at": "2026-11-24T11:27:20Z"
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/crypt_dash-v1.3.2/crypt_dash-v1.3.2-windows-x86_64.zip",
+      "sha256": "bac05c3dbcc03ab8ede0366a9da32f475930b986330f0df0c5f65e4421cc230f",
+      "file_size": 48345780,
+      "released_at": "2026-12-07T08:35:30Z"
     },
     {
       "platform": "browser",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/crypt_dash-v1.3.1/crypt_dash-v1.3.1-web.zip",
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/crypt_dash-v1.3.2/crypt_dash-v1.3.2-web.zip",
       "play_url": "https://chobitschii.github.io/games/crypt_dash/",
-      "sha256": "543f291c6838eee83d00978d16fb28feec8e02201b837705ea4d937e4a0da3a3",
-      "file_size": 22303112,
-      "released_at": "2026-11-24T11:27:20Z"
+      "sha256": "9a2862b39ed76d588186bc7ce7aff2f428b3c7de83fcbf63d7b5b99cfa4501fc",
+      "file_size": 22305019,
+      "released_at": "2026-12-07T08:35:30Z"
     }
   ],
   "media": [

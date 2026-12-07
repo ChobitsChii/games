@@ -31,45 +31,45 @@
   "builds": [
     {
       "platform": "android",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/block-stack-v1.2.1/block_stack-v1.2.1-android.apk",
-      "sha256": "55c5614bf323bf91aaa0c886ff112a5dcb2bf40c32a0d8133c4d63ce17314277",
-      "file_size": 60203222,
-      "released_at": "2026-11-24T12:13:01Z",
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/block_stack-v1.2.2/block_stack-v1.2.2-android.apk",
+      "sha256": "fd90494fc74ce118b7cf16e4b2ad2ee424ea2b5de5ae557ce38bd84cabba3080",
+      "file_size": 60207396,
+      "released_at": "2026-12-07T08:31:08Z",
       "android": {
         "package_name": "de.chobitschii.block_stack",
-        "version_code": 10201,
+        "version_code": 10202,
         "signing_certificate_sha256": "197d0294c7084604ca30a4790b9ee03b2f3a6d73b65d7ff924c48b7904c493fa"
       }
     },
     {
       "platform": "linux",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/block_stack-v1.2.1/block_stack-v1.2.1-linux-x86_64.zip",
-      "sha256": "2c4fca94685764458bf2866d2da3e2453c210da79d7dc82caf2e6c67b61b9ff7",
-      "file_size": 34027594,
-      "released_at": "2026-11-24T11:19:32Z"
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/block_stack-v1.2.2/block_stack-v1.2.2-linux-x86_64.tar.gz",
+      "sha256": "3b58773f5a38b8dedd572d9db0501b8991399063ece9f5c3c989eb1e8ffa40f9",
+      "file_size": 34029708,
+      "released_at": "2026-12-07T08:31:08Z"
     },
     {
       "platform": "windows",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/block_stack-v1.2.1/block_stack-v1.2.1-windows-x86_64.zip",
-      "sha256": "b5247ffffa073e347704d162c2476f85f5a5fd475af113228ca807ab733266e4",
-      "file_size": 43607522,
-      "released_at": "2026-11-24T11:19:32Z"
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/block_stack-v1.2.2/block_stack-v1.2.2-windows-x86_64.zip",
+      "sha256": "ab498c59db8816720f9e8efad3e5a22e622a6f4c140e8081f2eff2375d421796",
+      "file_size": 43609433,
+      "released_at": "2026-12-07T08:31:08Z"
     },
     {
       "platform": "browser",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/block_stack-v1.2.1/block_stack-v1.2.1-web.zip",
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/block_stack-v1.2.2/block_stack-v1.2.2-web.zip",
       "play_url": "https://chobitschii.github.io/games/block_stack/",
-      "sha256": "3a0cf4fed73c92d09c718714e54739be070a0fd3d1c9de6cb8f03a9692758d7d",
-      "file_size": 17758223,
-      "released_at": "2026-11-24T11:19:32Z"
+      "sha256": "30165884911ffca0f55a54c24d9900d208d304acb159d002fce2917359ff3cb5",
+      "file_size": 17759983,
+      "released_at": "2026-12-07T08:31:08Z"
     }
   ],
   "media": [

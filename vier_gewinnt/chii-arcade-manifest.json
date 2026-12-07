@@ -38,45 +38,45 @@
   "builds": [
     {
       "platform": "android",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/vier-gewinnt-v1.2.2/vier_gewinnt-v1.2.2-android.apk",
-      "sha256": "5644eacdbfee72371883c968d258e5c61a33484ec4eb696f134dbb7231428d3f",
-      "file_size": 60832198,
-      "released_at": "2026-11-24T12:13:18Z",
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/vier_gewinnt-v1.2.3/vier_gewinnt-v1.2.3-android.apk",
+      "sha256": "50837b0aab4ecbc66c458ebe45bc9fe17af96bf475949f87f7f22e8d9d69c256",
+      "file_size": 60836372,
+      "released_at": "2026-12-07T08:54:22Z",
       "android": {
         "package_name": "de.chobitschii.vier_gewinnt",
-        "version_code": 10202,
+        "version_code": 10203,
         "signing_certificate_sha256": "6bca48784ed9cf871a1c07dc27be5f1defb0d87150bfb8c16ab72f200b998c57"
       }
     },
     {
       "platform": "linux",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/vier_gewinnt-v1.2.2/vier_gewinnt-v1.2.2-linux-x86_64.zip",
-      "sha256": "f10627022eeb8f9d51835497f6d8a44f57e957118654a0673590f98bce0def92",
-      "file_size": 34573301,
-      "released_at": "2026-11-24T11:23:14Z"
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/vier_gewinnt-v1.2.3/vier_gewinnt-v1.2.3-linux-x86_64.tar.gz",
+      "sha256": "cba0744699f39c7876ea733f0b8b76269b76aa5254addd401b773d6b40edc447",
+      "file_size": 34576421,
+      "released_at": "2026-12-07T08:54:22Z"
     },
     {
       "platform": "windows",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/vier_gewinnt-v1.2.2/vier_gewinnt-v1.2.2-windows-x86_64.zip",
-      "sha256": "5dcc58b26dc25ab46f9b19e23f0d58b870c7f15123f810fd7563f2fffa842747",
-      "file_size": 44153324,
-      "released_at": "2026-11-24T11:23:14Z"
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/vier_gewinnt-v1.2.3/vier_gewinnt-v1.2.3-windows-x86_64.zip",
+      "sha256": "2e09309ce68c3203ca490190123716dfd4a5470174237ae4cc32637c2408e3b4",
+      "file_size": 44155292,
+      "released_at": "2026-12-07T08:54:22Z"
     },
     {
       "platform": "browser",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/vier_gewinnt-v1.2.2/vier_gewinnt-v1.2.2-web.zip",
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/vier_gewinnt-v1.2.3/vier_gewinnt-v1.2.3-web.zip",
       "play_url": "https://chobitschii.github.io/games/vier_gewinnt/",
-      "sha256": "464a4496fce0acd460de66bb2b91c3abec5403b8cf5e00776b826b32dfac6adb",
-      "file_size": 18178356,
-      "released_at": "2026-11-24T11:23:14Z"
+      "sha256": "bbed4722908c4b56067062bfca7a69a47a1bc7b22481b7f0aa54f75317f35ba5",
+      "file_size": 18180376,
+      "released_at": "2026-12-07T08:54:22Z"
     }
   ],
   "media": [

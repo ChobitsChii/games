@@ -38,45 +38,45 @@
   "builds": [
     {
       "platform": "android",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/asteroid-drift-v1.0.8/asteroid_drift-v1.0.8-android.apk",
-      "sha256": "d4a663f0ba18134f4fb62939349e3aee2c3868f76a68e2f18b7f92e0158a01ae",
-      "file_size": 55376244,
-      "released_at": "2026-11-24T12:12:44Z",
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/asteroid_drift-v1.0.9/asteroid_drift-v1.0.9-android.apk",
+      "sha256": "3373d699a6d4216622463fdb707466c895016f6b16be7e109847bd520dc79d17",
+      "file_size": 55380418,
+      "released_at": "2026-12-07T08:27:17Z",
       "android": {
         "package_name": "de.chobitschii.asteroid_drift",
-        "version_code": 10008,
+        "version_code": 10009,
         "signing_certificate_sha256": "6e01bb726481756ef6983175dc1cce649aa3c02ba77e50b4b14b3f34f5664aca"
       }
     },
     {
       "platform": "linux",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/asteroid_drift-v1.0.8/asteroid_drift-v1.0.8-linux-x86_64.zip",
-      "sha256": "3811935ed0fb51dc6b2eafe0d7748c7d92bc6a489c2049b13375547f5962e012",
-      "file_size": 29067361,
-      "released_at": "2026-11-24T11:15:33Z"
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/asteroid_drift-v1.0.9/asteroid_drift-v1.0.9-linux-x86_64.tar.gz",
+      "sha256": "c832642c67e485393d9b2b0c3e9e81f4ba54be8abd77ff3224d67e9886bf1df4",
+      "file_size": 29070303,
+      "released_at": "2026-12-07T08:27:17Z"
     },
     {
       "platform": "windows",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/asteroid_drift-v1.0.8/asteroid_drift-v1.0.8-windows-x86_64.zip",
-      "sha256": "e0d4f56a1bbe1cf94a549ee43347e3f0dc8154ae2b1aaa7fc551208e56d45e8c",
-      "file_size": 38648042,
-      "released_at": "2026-11-24T11:15:33Z"
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/asteroid_drift-v1.0.9/asteroid_drift-v1.0.9-windows-x86_64.zip",
+      "sha256": "bb945ca6fd88801721382936aaeebca25deb80ee2b4ea92ae46605bfea71fbb6",
+      "file_size": 38649873,
+      "released_at": "2026-12-07T08:27:17Z"
     },
     {
       "platform": "browser",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/asteroid_drift-v1.0.8/asteroid_drift-v1.0.8-web.zip",
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/asteroid_drift-v1.0.9/asteroid_drift-v1.0.9-web.zip",
       "play_url": "https://chobitschii.github.io/games/asteroid_drift/",
-      "sha256": "69e38649995af0a04ec83ac4d3e6fe7353706470233530866dbfc44aa2d385bf",
-      "file_size": 11242125,
-      "released_at": "2026-11-24T11:15:33Z"
+      "sha256": "e52c0b6511a75dc0de234415f6faa4a9abd96ffeeac891fd1a7785477c61dc2d",
+      "file_size": 11243840,
+      "released_at": "2026-12-07T08:27:17Z"
     }
   ],
   "media": [

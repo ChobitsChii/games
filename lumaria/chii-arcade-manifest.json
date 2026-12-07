@@ -31,45 +31,45 @@
   "builds": [
     {
       "platform": "android",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/lumaria-v1.1.0/lumaria-v1.1.0-android.apk",
-      "sha256": "8333f2fc49d95deb25cf505c61ee87ab88ba56e575f45af9315272bdd71a0bcb",
-      "file_size": 72928758,
-      "released_at": "2026-11-25T02:27:56Z",
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/lumaria-v1.1.1/lumaria-v1.1.1-android.apk",
+      "sha256": "bbd58f5a192a9e7e5a450f47df725112231ee98c619f64082864dbc436a0b6c6",
+      "file_size": 72932932,
+      "released_at": "2026-12-07T08:43:31Z",
       "android": {
         "package_name": "de.chobitschii.lumaria",
-        "version_code": 10100,
+        "version_code": 10101,
         "signing_certificate_sha256": "ca0d843d9013e0445624280ed786bde834de12d3e0f07c92592d3851510474db"
       }
     },
     {
       "platform": "linux",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/lumaria-v1.1.0/lumaria-v1.1.0-linux-x86_64.zip",
-      "sha256": "2c881179e1d9a11c9307396c0ef8ccff0ffc82da356d7109f27868e420a9b00c",
-      "file_size": 44157807,
-      "released_at": "2026-11-25T02:27:56Z"
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/lumaria-v1.1.1/lumaria-v1.1.1-linux-x86_64.tar.gz",
+      "sha256": "803340ec470fe42b82ecb1c24aee79584eea9b990fc4c14d3f1bc6c792e8ed0d",
+      "file_size": 44159788,
+      "released_at": "2026-12-07T08:43:31Z"
     },
     {
       "platform": "windows",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/lumaria-v1.1.0/lumaria-v1.1.0-windows-x86_64.zip",
-      "sha256": "b1112c7121a830e8dfc8114de87447e309618a463bdab249eec9d0756272ce96",
-      "file_size": 53739761,
-      "released_at": "2026-11-25T02:27:56Z"
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/lumaria-v1.1.1/lumaria-v1.1.1-windows-x86_64.zip",
+      "sha256": "62c1fc57361bd872c66ff465e6fe8c07931f185c3c493769aa46c5ec86979e5a",
+      "file_size": 53741665,
+      "released_at": "2026-12-07T08:43:31Z"
     },
     {
       "platform": "browser",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "channel": "stable",
-      "download_url": "https://github.com/ChobitsChii/games/releases/download/lumaria-v1.1.0/lumaria-v1.1.0-web.zip",
+      "download_url": "https://github.com/ChobitsChii/games/releases/download/lumaria-v1.1.1/lumaria-v1.1.1-web.zip",
       "play_url": "https://chobitschii.github.io/games/lumaria/",
-      "sha256": "b03e4938197caee28c7225dcce268298e46c38895bc232c5d74c75622eb33924",
-      "file_size": 29178475,
-      "released_at": "2026-11-25T02:27:56Z"
+      "sha256": "553fd1f4f7b1371653ce3acab8cdaa091b776fc8e60afa48c22891a09c3c354f",
+      "file_size": 29180179,
+      "released_at": "2026-12-07T08:43:31Z"
     }
   ],
   "media": [
